@@ -9,10 +9,9 @@
 
 </div>
 
-### 🧑‍💻 About Me
+### 🧑‍💻 Me
 
 - 🚀 Software Engineer who loves crafting **clean, elegant solutions**
-- 🔍 Enjoys diving deep into new concepts and tackling hard problems
 - 🤝 Always open to collaborating on **impactful projects**
 - 🌱 Learning continuously — building things that matter
 
