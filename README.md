@@ -33,7 +33,7 @@
 
 <img src="https://streak-stats.demolab.com/?user=nvdekay&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakNum=7aa2f7&sideNums=c0caf5&currStreakLabel=bb9af7&sideLabels=7aa2f7&dates=565f89&border_radius=12" width="80%" alt="GitHub Streak" />
 
-<img src="https://ghchart.rshah.org/7aa2f7/nvdekay" width="90%" alt="Contribution calendar" />
+<img src="./assets/contributions.svg" width="100%" alt="Contribution calendar" />
 
 </div>
 
