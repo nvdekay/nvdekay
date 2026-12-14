@@ -17,53 +17,24 @@
 
 ## 🧑‍💻 About Me
 
-```ts
-const khanh = {
-  role: "Software Engineer",
-  loves: ["clean code", "elegant solutions", "shipping products"],
-  openTo: "collaborating on impactful projects",
-  motto: "Learning continuously — building things that matter 🌱",
-};
-```
+- 🚀 Software Engineer who loves crafting **clean, elegant solutions**
+- 🤝 Open to collaborating on **impactful projects**
+- 🌱 Always learning — building things that matter
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-**Languages & Frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,nodejs,python&theme=dark" alt="Languages" />
-
-<br/>
-
-**Data & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,docker,git,linux,vscode&theme=dark" alt="Tools" />
-
+  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,nodejs,python,mysql,docker,git,linux,vscode&theme=dark&perline=12" alt="Tech stack" />
 </div>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nvdekay&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&include_all_commits=true&count_private=true&rank_icon=github&border_radius=12" height="180" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nvdekay&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&border_radius=12" height="180" alt="Top Languages" />
-
 <img src="https://streak-stats.demolab.com/?user=nvdekay&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakNum=7aa2f7&sideNums=c0caf5&currStreakLabel=bb9af7&sideLabels=7aa2f7&dates=565f89&border_radius=12" width="80%" alt="GitHub Streak" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nvdekay&theme=tokyonight" width="80%" alt="Contribution summary" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nvdekay&theme=tokyonight&utcOffset=7" height="170" alt="Productive time" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nvdekay&theme=tokyonight" height="170" alt="Repos per language" />
-
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nvdekay/nvdekay/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nvdekay/nvdekay/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/nvdekay/nvdekay/output/github-snake-dark.svg" />
-</picture>
 </div>
 
 <!-- ═══════════════ FOOTER ═══════════════ -->
