@@ -15,7 +15,7 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑‍💻 Me
 
 - 🚀 Software Engineer who loves crafting **clean, elegant solutions**
 - 🤝 Open to collaborating on **impactful projects**
